@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="Yibeltal Birhanu, full-stack developer building web, mobile, backend, and AI-powered systems in Ethiopia" width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
+    <img src="assets/hero.svg" alt="Yibeltal Birhanu, full-stack developer building web, mobile, backend, and AI-powered systems in Ethiopia" width="100%" />
+  </picture>
 </p>
 
 <p align="center">

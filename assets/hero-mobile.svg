@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="430" viewBox="0 0 390 430" role="img" aria-labelledby="title description">
+  <title id="title">Yibeltal Birhanu - Full-stack Developer</title>
+  <desc id="description">Mobile profile hero for a developer building web, mobile, backend, and AI-powered systems in Ethiopia.</desc>
+
+  <rect width="390" height="430" rx="24" fill="#0B0F14" stroke="#263241" stroke-width="1" />
+
+  <g stroke="#263241" stroke-width="1" opacity="0.22">
+    <line x1="32" y1="72" x2="358" y2="72" />
+    <line x1="32" y1="144" x2="358" y2="144" />
+    <line x1="32" y1="216" x2="358" y2="216" />
+    <line x1="32" y1="288" x2="358" y2="288" />
+    <line x1="32" y1="360" x2="358" y2="360" />
+    <line x1="80" y1="32" x2="80" y2="398" />
+    <line x1="160" y1="32" x2="160" y2="398" />
+    <line x1="240" y1="32" x2="240" y2="398" />
+    <line x1="320" y1="32" x2="320" y2="398" />
+  </g>
+
+  <rect x="28" y="34" width="72" height="3" rx="1.5" fill="#22D3EE" />
+
+  <text x="28" y="66" fill="#22D3EE" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4">FULL-STACK DEVELOPER</text>
+
+  <text x="27" y="112" fill="#F5F7FA" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="38" font-weight="700" letter-spacing="-1">Yibeltal Birhanu</text>
+
+  <text x="29" y="154" fill="#D1D5DB" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18">Web, mobile, backend,</text>
+  <text x="29" y="181" fill="#D1D5DB" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="18">and AI-powered systems.</text>
+
+  <text x="29" y="222" fill="#9CA3AF" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15">Information Technology student</text>
+  <text x="29" y="250" fill="#9CA3AF" font-family="Inter, 'Segoe UI', system-ui, sans-serif" font-size="15">Ethiopia</text>
+
+  <g transform="translate(29 290)">
+    <rect width="332" height="96" rx="16" fill="#111827" stroke="#263241" stroke-width="1" />
+
+    <text x="20" y="32" font-family="'SF Mono', 'Cascadia Code', Consolas, monospace" font-size="14">
+      <tspan fill="#22D3EE">$</tspan><tspan fill="#9CA3AF"> profile</tspan>
+    </text>
+    <text x="20" y="58" fill="#F5F7FA" font-family="'SF Mono', 'Cascadia Code', Consolas, monospace" font-size="13">focus    web | mobile | backend | AI</text>
+    <text x="20" y="80" fill="#22D3EE" font-family="'SF Mono', 'Cascadia Code', Consolas, monospace" font-size="13">status   open-to-work</text>
+  </g>
+</svg>
